@@ -1,14 +1,14 @@
 {
   "pc_online": true,
-  "updated_at": "2026-12-03T18:20:43Z",
-  "last_updated": "2026-12-03T18:20:43Z",
+  "updated_at": "2026-12-03T19:20:47Z",
+  "last_updated": "2026-12-03T19:20:47Z",
   "start_date": "2026-07-26",
   "start_balance": 600,
-  "current_balance": 303.77,
-  "balance": 303.77,
-  "equity": 303.77,
-  "pnl_total": -496.23,
-  "pnl_pct": -82.71,
+  "current_balance": 274.09,
+  "balance": 274.09,
+  "equity": 274.09,
+  "pnl_total": -525.91,
+  "pnl_pct": -87.65,
   "tunnel_url": "https://chapel-sponsorship-reload-implied.trycloudflare.com",
   "arb_gold": {
     "trades": [
@@ -797,20 +797,6 @@
     "trades": [
       {
         "direction": "SELL",
-        "duration_min": 8,
-        "ea_name": "EMA200-USTEC",
-        "entry_price": 29481.98,
-        "entry_time": "2026-09-11 15:45 UTC",
-        "exit_comment": "[tp 29463.80000]",
-        "exit_price": 29463.8,
-        "exit_time": "2026-09-11 15:53 UTC",
-        "magic": 550209,
-        "profit_usd": 14.54,
-        "result": "WIN",
-        "ticket": "105554407"
-      },
-      {
-        "direction": "SELL",
         "duration_min": 3,
         "ea_name": "EMA200-USTEC",
         "entry_price": 29193.72,
@@ -1119,12 +1105,12 @@
       }
     ],
     "summary": {
-      "total": 23,
-      "wins": 16,
+      "total": 22,
+      "wins": 15,
       "losses": 7,
-      "pnl": -311.96,
-      "win_rate": 69.6,
-      "profit_factor": 0.47,
+      "pnl": -326.5,
+      "win_rate": 68.2,
+      "profit_factor": 0.45,
       "target_wr": 84
     },
     "open_position": null,
@@ -1140,20 +1126,6 @@
   },
   "ema200_multi": {
     "trades": [
-      {
-        "direction": "SELL",
-        "duration_min": 8,
-        "ea_name": "EMA200-MULTI",
-        "entry_price": 29482.72,
-        "entry_time": "2026-09-11 15:45 UTC",
-        "exit_comment": "[tp 29463.80000]",
-        "exit_price": 29463.8,
-        "exit_time": "2026-09-11 15:53 UTC",
-        "magic": 550211,
-        "profit_usd": 15.14,
-        "result": "WIN",
-        "ticket": "105554406"
-      },
       {
         "direction": "BUY",
         "duration_min": 18,
@@ -1618,12 +1590,12 @@
       }
     ],
     "summary": {
-      "total": 34,
-      "wins": 24,
+      "total": 33,
+      "wins": 23,
       "losses": 10,
-      "pnl": -160.07,
-      "win_rate": 70.6,
-      "profit_factor": 0.69,
+      "pnl": -175.21,
+      "win_rate": 69.7,
+      "profit_factor": 0.66,
       "target_wr": 84
     },
     "open_position": null,
@@ -2158,20 +2130,6 @@
     },
     {
       "direction": "SELL",
-      "duration_min": 8,
-      "ea_name": "EMA200-USTEC",
-      "entry_price": 29481.98,
-      "entry_time": "2026-09-11 15:45 UTC",
-      "exit_comment": "[tp 29463.80000]",
-      "exit_price": 29463.8,
-      "exit_time": "2026-09-11 15:53 UTC",
-      "magic": 550209,
-      "profit_usd": 14.54,
-      "result": "WIN",
-      "ticket": "105554407"
-    },
-    {
-      "direction": "SELL",
       "duration_min": 3,
       "ea_name": "EMA200-USTEC",
       "entry_price": 29193.72,
@@ -2675,20 +2633,6 @@
       "ticket": "108355079"
     },
     {
-      "direction": "SELL",
-      "duration_min": 8,
-      "ea_name": "EMA200-MULTI",
-      "entry_price": 29482.72,
-      "entry_time": "2026-09-11 15:45 UTC",
-      "exit_comment": "[tp 29463.80000]",
-      "exit_price": 29463.8,
-      "exit_time": "2026-09-11 15:53 UTC",
-      "magic": 550211,
-      "profit_usd": 15.14,
-      "result": "WIN",
-      "ticket": "105554406"
-    },
-    {
       "direction": "BUY",
       "duration_min": 18,
       "ea_name": "EMA200-MULTI",
@@ -3154,12 +3098,12 @@
   "open_positions": [],
   "open_position": null,
   "summary": {
-    "total": 108,
-    "wins": 76,
+    "total": 106,
+    "wins": 74,
     "losses": 32,
-    "pnl": -496.23,
-    "win_rate": 70.4,
-    "profit_factor": 0.68
+    "pnl": -525.91,
+    "win_rate": 69.8,
+    "profit_factor": 0.66
   },
-  "message": "ARB:17t $-29.81 | NY:20t $-44.92 | ORO2:14t $+50.53 | USTEC:23t $-311.96 | MULTI:34t $-160.07 | Total:$-496.23"
+  "message": "ARB:17t $-29.81 | NY:20t $-44.92 | ORO2:14t $+50.53 | USTEC:22t $-326.50 | MULTI:33t $-175.21 | Total:$-525.91"
 }
