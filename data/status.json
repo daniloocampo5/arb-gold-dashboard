@@ -1,6 +1,6 @@
 {
-  "pc_online": true,
-  "updated_at": "2026-12-11T05:43:06Z",
+  "pc_online": false,
+  "updated_at": "2026-12-11T05:47:59Z",
   "last_updated": "2026-12-11T05:43:06Z",
   "start_date": "2026-07-26",
   "start_balance": 600,
@@ -4628,5 +4628,5 @@
     "win_rate": 74.1,
     "profit_factor": 0.85
   },
-  "message": "[MT5-directo] ARB:28t $+112.18 | NY:40t $+98.66 | ORO2:24t $-57.91 | USTEC:26t $-271.17 | MULTI:44t $-165.02"
+  "message": "PC detectada pero Flask y MT5 no responden. Datos anteriores conservados."
 }
