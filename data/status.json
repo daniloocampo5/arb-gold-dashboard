@@ -1,14 +1,14 @@
 {
   "pc_online": true,
-  "updated_at": "2026-12-17T11:42:30Z",
-  "last_updated": "2026-12-17T11:42:30Z",
+  "updated_at": "2026-12-17T12:42:39Z",
+  "last_updated": "2026-12-17T12:42:39Z",
   "start_date": "2026-07-26",
   "start_balance": 600,
-  "current_balance": 173.51,
-  "balance": 173.51,
-  "equity": 173.51,
-  "pnl_total": -626.49,
-  "pnl_pct": -104.41,
+  "current_balance": 168.41,
+  "balance": 168.41,
+  "equity": 168.41,
+  "pnl_total": -631.59,
+  "pnl_pct": -105.27,
   "tunnel_url": "https://tour-header-vancouver-slide.trycloudflare.com",
   "arb_gold": {
     "trades": [
@@ -945,20 +945,6 @@
   "ema200_multi": {
     "trades": [
       {
-        "direction": "SELL",
-        "duration_min": 50,
-        "ea_name": "EMA200-MULTI",
-        "entry_price": 30697.72,
-        "entry_time": "2026-09-25 08:55 UTC",
-        "exit_comment": "[tp 30684.98000]",
-        "exit_price": 30684.98,
-        "exit_time": "2026-09-25 09:45 UTC",
-        "magic": 550211,
-        "profit_usd": 5.1,
-        "result": "WIN",
-        "ticket": "106316319"
-      },
-      {
         "direction": "BUY",
         "duration_min": 16,
         "ea_name": "EMA200-MULTI",
@@ -1296,12 +1282,12 @@
       }
     ],
     "summary": {
-      "total": 25,
-      "wins": 17,
+      "total": 24,
+      "wins": 16,
       "losses": 8,
-      "pnl": -202.36,
-      "win_rate": 68.0,
-      "profit_factor": 0.55,
+      "pnl": -207.46,
+      "win_rate": 66.7,
+      "profit_factor": 0.54,
       "target_wr": 84
     },
     "open_position": null,
@@ -2157,20 +2143,6 @@
       "ticket": "108355079"
     },
     {
-      "direction": "SELL",
-      "duration_min": 50,
-      "ea_name": "EMA200-MULTI",
-      "entry_price": 30697.72,
-      "entry_time": "2026-09-25 08:55 UTC",
-      "exit_comment": "[tp 30684.98000]",
-      "exit_price": 30684.98,
-      "exit_time": "2026-09-25 09:45 UTC",
-      "magic": 550211,
-      "profit_usd": 5.1,
-      "result": "WIN",
-      "ticket": "106316319"
-    },
-    {
       "direction": "BUY",
       "duration_min": 16,
       "ea_name": "EMA200-MULTI",
@@ -2510,12 +2482,12 @@
   "open_positions": [],
   "open_position": null,
   "summary": {
-    "total": 85,
-    "wins": 58,
+    "total": 84,
+    "wins": 57,
     "losses": 27,
-    "pnl": -626.49,
-    "win_rate": 68.2,
+    "pnl": -631.59,
+    "win_rate": 67.9,
     "profit_factor": 0.56
   },
-  "message": "ARB:14t $-15.15 | NY:16t $-84.52 | ORO2:13t $+38.21 | USTEC:17t $-362.67 | MULTI:25t $-202.36 | Total:$-626.49"
+  "message": "ARB:14t $-15.15 | NY:16t $-84.52 | ORO2:13t $+38.21 | USTEC:17t $-362.67 | MULTI:24t $-207.46 | Total:$-631.59"
 }
