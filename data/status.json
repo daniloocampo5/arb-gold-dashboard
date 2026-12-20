@@ -1,14 +1,14 @@
 {
   "pc_online": true,
-  "updated_at": "2026-12-20T18:25:57Z",
-  "last_updated": "2026-12-20T18:25:57Z",
+  "updated_at": "2026-12-20T19:26:02Z",
+  "last_updated": "2026-12-20T19:26:02Z",
   "start_date": "2026-07-26",
   "start_balance": 600,
-  "current_balance": 153.24,
-  "balance": 153.24,
-  "equity": 153.24,
-  "pnl_total": -646.76,
-  "pnl_pct": -107.79,
+  "current_balance": 129.88,
+  "balance": 129.88,
+  "equity": 129.88,
+  "pnl_total": -670.12,
+  "pnl_pct": -111.69,
   "tunnel_url": "https://tour-header-vancouver-slide.trycloudflare.com",
   "arb_gold": {
     "trades": [
@@ -232,20 +232,6 @@
     "trades": [
       {
         "direction": "BUY",
-        "duration_min": 12,
-        "ea_name": "EMA200-NY",
-        "entry_price": 4120.06,
-        "entry_time": "2026-09-28 15:45 UTC",
-        "exit_comment": "[tp 4124.04500]",
-        "exit_price": 4124.05,
-        "exit_time": "2026-09-28 15:57 UTC",
-        "magic": 550208,
-        "profit_usd": 3.99,
-        "result": "WIN",
-        "ticket": "106435399"
-      },
-      {
-        "direction": "BUY",
         "duration_min": 3,
         "ea_name": "EMA200-NY",
         "entry_price": 4157.99,
@@ -456,12 +442,12 @@
       }
     ],
     "summary": {
-      "total": 16,
-      "wins": 13,
+      "total": 15,
+      "wins": 12,
       "losses": 3,
-      "pnl": -84.52,
-      "win_rate": 81.2,
-      "profit_factor": 0.6,
+      "pnl": -88.51,
+      "win_rate": 80.0,
+      "profit_factor": 0.58,
       "target_wr": 84
     },
     "open_position": null,
@@ -683,20 +669,6 @@
   },
   "ema200_ustec": {
     "trades": [
-      {
-        "direction": "BUY",
-        "duration_min": 2,
-        "ea_name": "EMA200-USTEC",
-        "entry_price": 30263.15,
-        "entry_time": "2026-09-28 15:35 UTC",
-        "exit_comment": "[tp 30286.67000]",
-        "exit_price": 30286.67,
-        "exit_time": "2026-09-28 15:37 UTC",
-        "magic": 550209,
-        "profit_usd": 9.41,
-        "result": "WIN",
-        "ticket": "106434903"
-      },
       {
         "direction": "SELL",
         "duration_min": 14,
@@ -923,12 +895,12 @@
       }
     ],
     "summary": {
-      "total": 17,
-      "wins": 11,
+      "total": 16,
+      "wins": 10,
       "losses": 6,
-      "pnl": -362.67,
-      "win_rate": 64.7,
-      "profit_factor": 0.35,
+      "pnl": -372.08,
+      "win_rate": 62.5,
+      "profit_factor": 0.33,
       "target_wr": 84
     },
     "open_position": null,
@@ -944,20 +916,6 @@
   },
   "ema200_multi": {
     "trades": [
-      {
-        "direction": "BUY",
-        "duration_min": 2,
-        "ea_name": "EMA200-MULTI",
-        "entry_price": 30261.78,
-        "entry_time": "2026-09-28 15:35 UTC",
-        "exit_comment": "[tp 30286.67000]",
-        "exit_price": 30286.67,
-        "exit_time": "2026-09-28 15:37 UTC",
-        "magic": 550211,
-        "profit_usd": 9.96,
-        "result": "WIN",
-        "ticket": "106434904"
-      },
       {
         "direction": "SELL",
         "duration_min": 14,
@@ -1268,12 +1226,12 @@
       }
     ],
     "summary": {
-      "total": 23,
-      "wins": 15,
+      "total": 22,
+      "wins": 14,
       "losses": 8,
-      "pnl": -222.63,
-      "win_rate": 65.2,
-      "profit_factor": 0.5,
+      "pnl": -232.59,
+      "win_rate": 63.6,
+      "profit_factor": 0.48,
       "target_wr": 84
     },
     "open_position": null,
@@ -1486,20 +1444,6 @@
     },
     {
       "direction": "BUY",
-      "duration_min": 12,
-      "ea_name": "EMA200-NY",
-      "entry_price": 4120.06,
-      "entry_time": "2026-09-28 15:45 UTC",
-      "exit_comment": "[tp 4124.04500]",
-      "exit_price": 4124.05,
-      "exit_time": "2026-09-28 15:57 UTC",
-      "magic": 550208,
-      "profit_usd": 3.99,
-      "result": "WIN",
-      "ticket": "106435399"
-    },
-    {
-      "direction": "BUY",
       "duration_min": 3,
       "ea_name": "EMA200-NY",
       "entry_price": 4157.99,
@@ -1707,20 +1651,6 @@
       "profit_usd": 5.84,
       "result": "WIN",
       "ticket": "109659048"
-    },
-    {
-      "direction": "BUY",
-      "duration_min": 2,
-      "ea_name": "EMA200-USTEC",
-      "entry_price": 30263.15,
-      "entry_time": "2026-09-28 15:35 UTC",
-      "exit_comment": "[tp 30286.67000]",
-      "exit_price": 30286.67,
-      "exit_time": "2026-09-28 15:37 UTC",
-      "magic": 550209,
-      "profit_usd": 9.41,
-      "result": "WIN",
-      "ticket": "106434903"
     },
     {
       "direction": "SELL",
@@ -2129,20 +2059,6 @@
       "ticket": "108355079"
     },
     {
-      "direction": "BUY",
-      "duration_min": 2,
-      "ea_name": "EMA200-MULTI",
-      "entry_price": 30261.78,
-      "entry_time": "2026-09-28 15:35 UTC",
-      "exit_comment": "[tp 30286.67000]",
-      "exit_price": 30286.67,
-      "exit_time": "2026-09-28 15:37 UTC",
-      "magic": 550211,
-      "profit_usd": 9.96,
-      "result": "WIN",
-      "ticket": "106434904"
-    },
-    {
       "direction": "SELL",
       "duration_min": 14,
       "ea_name": "EMA200-MULTI",
@@ -2454,12 +2370,12 @@
   "open_positions": [],
   "open_position": null,
   "summary": {
-    "total": 83,
-    "wins": 56,
+    "total": 80,
+    "wins": 53,
     "losses": 27,
-    "pnl": -646.76,
-    "win_rate": 67.5,
-    "profit_factor": 0.55
+    "pnl": -670.12,
+    "win_rate": 66.2,
+    "profit_factor": 0.53
   },
-  "message": "ARB:14t $-15.15 | NY:16t $-84.52 | ORO2:13t $+38.21 | USTEC:17t $-362.67 | MULTI:23t $-222.63 | Total:$-646.76"
+  "message": "ARB:14t $-15.15 | NY:15t $-88.51 | ORO2:13t $+38.21 | USTEC:16t $-372.08 | MULTI:22t $-232.59 | Total:$-670.12"
 }
