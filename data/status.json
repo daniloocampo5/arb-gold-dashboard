@@ -1,14 +1,14 @@
 {
   "pc_online": true,
-  "updated_at": "2026-12-27T18:53:10Z",
-  "last_updated": "2026-12-27T18:53:10Z",
+  "updated_at": "2026-12-27T19:53:17Z",
+  "last_updated": "2026-12-27T19:53:17Z",
   "start_date": "2026-07-26",
   "start_balance": 600,
-  "current_balance": 12.28,
-  "balance": 12.28,
-  "equity": 12.28,
-  "pnl_total": -787.72,
-  "pnl_pct": -131.29,
+  "current_balance": 1.11,
+  "balance": 1.11,
+  "equity": 1.11,
+  "pnl_total": -798.89,
+  "pnl_pct": -133.15,
   "tunnel_url": "https://tour-header-vancouver-slide.trycloudflare.com",
   "arb_gold": {
     "trades": [
@@ -203,20 +203,6 @@
   "ema200_ny": {
     "trades": [
       {
-        "direction": "BUY",
-        "duration_min": 105,
-        "ea_name": "EMA200-NY",
-        "entry_price": 4132.94,
-        "entry_time": "2026-10-05 16:05 UTC",
-        "exit_comment": "[tp 4135.73300]",
-        "exit_price": 4135.73,
-        "exit_time": "2026-10-05 17:50 UTC",
-        "magic": 550208,
-        "profit_usd": 8.38,
-        "result": "WIN",
-        "ticket": "106786437"
-      },
-      {
         "direction": "SELL",
         "duration_min": 8,
         "ea_name": "EMA200-NY",
@@ -386,12 +372,12 @@
       }
     ],
     "summary": {
-      "total": 13,
-      "wins": 10,
+      "total": 12,
+      "wins": 9,
       "losses": 3,
-      "pnl": -104.87,
-      "win_rate": 76.9,
-      "profit_factor": 0.51,
+      "pnl": -113.25,
+      "win_rate": 75.0,
+      "profit_factor": 0.47,
       "target_wr": 84
     },
     "open_position": null,
@@ -408,20 +394,6 @@
   },
   "ema200_oro2": {
     "trades": [
-      {
-        "direction": "BUY",
-        "duration_min": 105,
-        "ea_name": "EMA200-ORO2",
-        "entry_price": 4132.94,
-        "entry_time": "2026-10-05 16:05 UTC",
-        "exit_comment": "[tp 4135.73300]",
-        "exit_price": 4135.73,
-        "exit_time": "2026-10-05 17:50 UTC",
-        "magic": 550210,
-        "profit_usd": 2.79,
-        "result": "WIN",
-        "ticket": "106786436"
-      },
       {
         "direction": "SELL",
         "duration_min": 8,
@@ -564,12 +536,12 @@
       }
     ],
     "summary": {
-      "total": 11,
-      "wins": 9,
+      "total": 10,
+      "wins": 8,
       "losses": 2,
-      "pnl": 15.39,
-      "win_rate": 81.8,
-      "profit_factor": 1.31,
+      "pnl": 12.6,
+      "win_rate": 80.0,
+      "profit_factor": 1.25,
       "target_wr": 84
     },
     "open_position": null,
@@ -1233,20 +1205,6 @@
       "ticket": "109639523"
     },
     {
-      "direction": "BUY",
-      "duration_min": 105,
-      "ea_name": "EMA200-NY",
-      "entry_price": 4132.94,
-      "entry_time": "2026-10-05 16:05 UTC",
-      "exit_comment": "[tp 4135.73300]",
-      "exit_price": 4135.73,
-      "exit_time": "2026-10-05 17:50 UTC",
-      "magic": 550208,
-      "profit_usd": 8.38,
-      "result": "WIN",
-      "ticket": "106786437"
-    },
-    {
       "direction": "SELL",
       "duration_min": 8,
       "ea_name": "EMA200-NY",
@@ -1595,20 +1553,6 @@
       "profit_usd": -133.45,
       "result": "LOSS",
       "ticket": "109765028"
-    },
-    {
-      "direction": "BUY",
-      "duration_min": 105,
-      "ea_name": "EMA200-ORO2",
-      "entry_price": 4132.94,
-      "entry_time": "2026-10-05 16:05 UTC",
-      "exit_comment": "[tp 4135.73300]",
-      "exit_price": 4135.73,
-      "exit_time": "2026-10-05 17:50 UTC",
-      "magic": 550210,
-      "profit_usd": 2.79,
-      "result": "WIN",
-      "ticket": "106786436"
     },
     {
       "direction": "SELL",
@@ -2006,12 +1950,12 @@
   "open_positions": [],
   "open_position": null,
   "summary": {
-    "total": 67,
-    "wins": 42,
+    "total": 65,
+    "wins": 40,
     "losses": 25,
-    "pnl": -787.72,
-    "win_rate": 62.7,
-    "profit_factor": 0.43
+    "pnl": -798.89,
+    "win_rate": 61.5,
+    "profit_factor": 0.42
   },
-  "message": "ARB:12t $-14.11 | NY:13t $-104.87 | ORO2:11t $+15.39 | USTEC:13t $-424.93 | MULTI:18t $-259.20 | Total:$-787.72"
+  "message": "ARB:12t $-14.11 | NY:12t $-113.25 | ORO2:10t $+12.60 | USTEC:13t $-424.93 | MULTI:18t $-259.20 | Total:$-798.89"
 }
