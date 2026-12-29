@@ -1,31 +1,17 @@
 {
   "pc_online": true,
-  "updated_at": "2026-12-29T10:58:53Z",
-  "last_updated": "2026-12-29T10:58:53Z",
+  "updated_at": "2026-12-29T11:59:00Z",
+  "last_updated": "2026-12-29T11:59:00Z",
   "start_date": "2026-07-26",
   "start_balance": 600,
-  "current_balance": -24.06,
-  "balance": -24.06,
-  "equity": -24.06,
-  "pnl_total": -824.06,
-  "pnl_pct": -137.34,
+  "current_balance": -51.57,
+  "balance": -51.57,
+  "equity": -51.57,
+  "pnl_total": -851.57,
+  "pnl_pct": -141.93,
   "tunnel_url": "https://tour-header-vancouver-slide.trycloudflare.com",
   "arb_gold": {
     "trades": [
-      {
-        "direction": "SELL",
-        "duration_min": 236,
-        "ea_name": "ARB-Gold",
-        "entry_price": 4125.98,
-        "entry_time": "2026-10-07 08:30 UTC",
-        "exit_comment": "[tp 4098.48200]",
-        "exit_price": 4098.48,
-        "exit_time": "2026-10-07 12:26 UTC",
-        "magic": 20260613,
-        "profit_usd": 27.51,
-        "result": "WIN",
-        "ticket": "106896507"
-      },
       {
         "direction": "BUY",
         "duration_min": 325,
@@ -182,12 +168,12 @@
       }
     ],
     "summary": {
-      "total": 12,
-      "wins": 5,
+      "total": 11,
+      "wins": 4,
       "losses": 7,
-      "pnl": -14.11,
-      "win_rate": 41.7,
-      "profit_factor": 0.9,
+      "pnl": -41.62,
+      "win_rate": 36.4,
+      "profit_factor": 0.71,
       "target_wr": 45
     },
     "open_position": null,
@@ -994,20 +980,6 @@
     }
   },
   "trades": [
-    {
-      "direction": "SELL",
-      "duration_min": 236,
-      "ea_name": "ARB-Gold",
-      "entry_price": 4125.98,
-      "entry_time": "2026-10-07 08:30 UTC",
-      "exit_comment": "[tp 4098.48200]",
-      "exit_price": 4098.48,
-      "exit_time": "2026-10-07 12:26 UTC",
-      "magic": 20260613,
-      "profit_usd": 27.51,
-      "result": "WIN",
-      "ticket": "106896507"
-    },
     {
       "direction": "BUY",
       "duration_min": 325,
@@ -1866,12 +1838,12 @@
   "open_positions": [],
   "open_position": null,
   "summary": {
-    "total": 62,
-    "wins": 37,
+    "total": 61,
+    "wins": 36,
     "losses": 25,
-    "pnl": -824.06,
-    "win_rate": 59.7,
-    "profit_factor": 0.41
+    "pnl": -851.57,
+    "win_rate": 59.0,
+    "profit_factor": 0.39
   },
-  "message": "ARB:12t $-14.11 | NY:12t $-113.25 | ORO2:10t $+12.60 | USTEC:12t $-431.81 | MULTI:16t $-277.49 | Total:$-824.06"
+  "message": "ARB:11t $-41.62 | NY:12t $-113.25 | ORO2:10t $+12.60 | USTEC:12t $-431.81 | MULTI:16t $-277.49 | Total:$-851.57"
 }
